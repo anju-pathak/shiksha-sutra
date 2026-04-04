@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/* HEADER */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo h2 {
+  color: #000;
+}
+
+.logo p {
+  font-size: 12px;
+}
+
+.badges span {
+  margin-left: 15px;
+  font-size: 12px;
+  background: #eee;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+/* MAIN */
+.main {
+  display: flex;
+  padding: 30px;
+  gap: 20px;
+}
+
+/* LEFT PANEL */
+.left {
+  flex: 1;
+}
+
+.banner {
+  background: linear-gradient(90deg, #ff5a2c, #ff6f3c);
+  color: white;
+  padding: 40px;
+  border-radius: 8px;
+  height: 100%;
+}
+
+.banner h1 {
+  font-size: 50px;
+  line-height: 1.2;
+}
+
+.banner h1 span {
+  background: #0b5ed7;
+  padding: 5px 10px;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+.banner h2 {
+  margin-top: 20px;
+  font-size: 30px;
+}
+
+.date-box {
+  margin-top: 30px;
+  background: #0b5ed7;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.date-box h3 {
+  background: white;
+  color: black;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.exam-date {
+  margin-top: 20px;
+}
+
+/* RIGHT PANEL */
+.right {
+  flex: 1;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.right h2 {
+  margin-bottom: 10px;
+}
+
+.right p {
+  font-size: 14px;
+}
+
+.right small {
+  display: block;
+  margin: 10px 0 20px;
+}
+
+/* FORM */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row input {
+  flex: 1;
+}
+
+/* MOBILE FIELD */
+.mobile {
+  display: flex;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.mobile span {
+  padding: 10px;
+  background: #f1f1f1;
+}
+
+.mobile input {
+  border: none;
+  flex: 1;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #ff5a2c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e04e25;
+}
